@@ -1,5 +1,5 @@
 # RM_Games-in-Python
-Rishit Maiti; Current Computer Science Junior at Arizona State University; I had a lot of fun developing these games in Python throughout high school and college. 
+Rishit Maiti; Current Computer Science Junior at Arizona State University; I developed these games in Python to apply the fundamental computer science and programming concepts that I've learned throughout my undergraduate courses and experiences. 
 
 Code Descriptions
 1. 3 Body Simulation - Used turtle graphics to simulate the planetary movements of three planets (bodies).
